@@ -35,7 +35,7 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         <a href="#" className="flex items-center gap-2.5 group">
           <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-500 flex items-center justify-center text-white font-bold text-sm group-hover:scale-110 transition-transform shadow-lg shadow-indigo-500/20">
-            LF
+            <img src="/foto_perfil.png" alt="Lucas Farias" style={{borderRadius: 10}} />
           </div>
           <span className="font-semibold text-white hidden sm:block tracking-tight">Lucas Farias</span>
         </a>

@@ -32,13 +32,13 @@ export default function About() {
             <motion.div variants={fadeUp} className="flex justify-center">
               <div className="relative">
                 <div className="w-60 h-60 sm:w-72 sm:h-72 rounded-3xl bg-gradient-to-br from-indigo-500/10 to-cyan-500/10 border border-white/10 flex items-center justify-center">
-                  <span className="text-7xl sm:text-8xl font-black gradient-text select-none">LF</span>
+                  <img src="/foto_perfil.png" alt="Lucas Farias" style={{borderRadius: 5}} />
                 </div>
 
                 {/* Flag badge */}
                 <div className="absolute -top-4 -right-4 w-16 h-16 glass rounded-2xl border border-white/10 flex flex-col items-center justify-center gap-0.5 shadow-xl">
                   <span className="text-xl">🇵🇹</span>
-                  <span className="text-[9px] text-zinc-500">Lisbon</span>
+                  <span className="text-[9px] text-white">Lisbon</span>
                 </div>
 
                 {/* Available badge */}
